@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@plugin "daisyui";
+
+
+*{
+    font-family: "Inter", sans-serif;
+ }
+@theme {
+    --color-main: #10B981;
+    --color-bord: #E2E8F0;
+    --color-fgf: #90A1B9;
+     --color-specialblack: #0F172B;
+    --font-specialFont: "Lexend", sans-serif;
+
+}
+
+
+@layer components {
+    .categoryhover {
+        @apply hover:bg-main/10 rounded-2xl w-full h-17.25 pt-3 flex text-fgf items-center flex-col gap-1
+    }
+
+    .categoryActive {
+        @apply text-main
+
+
+        
+    }
+     .inputBox{
+            @apply h-full w-90 bg-[#F8FAFC] border border-bord rounded-xl flex items-center px-4 gap-3.25;
+        }
+        .inputSearch{
+            @apply w-56 h-4.25 border-0 outline-none
+        }
+
+        .buttonspecial{
+            @apply w-88.75 h-15  flex  justify-center items-center gap-3 text-white rounded-2xl text-[14px] font-specialFont uppercase shadow-[#00BC7D33]  gap-2 bg-main
+        }
+}
