@@ -4,7 +4,7 @@ import Cashier from "./layout/Cashier";
 import Mainorder from "./component/Mainorder";
 import Prouduct from "./component/Prouduct";
 import { h1 } from "framer-motion/client";
-import ShowMain from "./component/showMain";
+import ShowMain from "./component/ShowMain";
  
 
 
